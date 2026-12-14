@@ -11,8 +11,8 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cirreum.Logging.Deferred" Version="1.0.121" />
-		<PackageReference Include="Cirreum.IdentityProvider" Version="2.1.1" />
+		<PackageReference Include="Cirreum.Logging.Deferred" Version="1.0.122" />
+		<PackageReference Include="Cirreum.IdentityProvider" Version="2.1.2" />
 	</ItemGroup>
 
 	<ItemGroup>
